@@ -1,4 +1,6 @@
-# SNAFU
+# nitori_snafu (SNAFU fork)
+
+> Open Gensokyo Network fork of [SNAFU](https://github.com/shepmaster/snafu) `0.9.2` (MIT OR Apache-2.0), published as `nitori_snafu` / `nitori_snafu_derive` pending upstream [PR #565](https://github.com/shepmaster/snafu/pull/565). Exposes library crate `snafu` as a drop-in replacement (`snafu = { package = "nitori_snafu", version = "0.1.0-alpha.1" }`).
 
 **S**ituation **N**ormal: **A**ll **F**ouled **U**p
 
